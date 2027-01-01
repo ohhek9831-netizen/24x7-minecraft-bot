@@ -8,7 +8,7 @@
   "server": {
     "ip": "sanjeevjoin.aternos.me",
     "port": 61448,
-    "version": "1.26.4.1",
+    "version": "1.26.4",
     "try-creative": false
   },
   "position": {
