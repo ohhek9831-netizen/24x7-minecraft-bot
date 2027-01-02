@@ -6,6 +6,7 @@ const { Movements, pathfinder, goals } = require("mineflayer-pathfinder");
 const { GoalBlock } = goals;
 const config = require("./settings.json");
 const express = require("express");
+const humanPlayer = require("./humanPlayer");
 const http = require("http");
 const https = require("https");
 
@@ -1224,6 +1225,7 @@ function createBot() {
     });
 
     bot.loadPlugin(pathfinder);
+    humanPlayer(bot, addLog);
 
     // FIX: connection timeout - end the old bot before reconnecting to avoid ghost bots
     clearBotTimeouts();
